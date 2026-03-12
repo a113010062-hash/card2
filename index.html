@@ -1,0 +1,888 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:新細明體;
+	panose-1:2 2 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:2 11 0 4 2 2 2 2 2 4;}
+@font-face
+	{font-family:"\@新細明體";
+	panose-1:2 1 6 1 0 1 1 1 1 1;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	layout-grid:18.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=ZH-TW link="#467886" vlink="#96607D" style='word-wrap:break-word;
+text-justify-trim:punctuation'>
+
+<div class=WordSection1 style='layout-grid:18.0pt'>
+
+<p class=MsoNormal><span lang=EN-US>&lt;!DOCTYPE html&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;html lang=&quot;zh-TW&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;meta charset=&quot;UTF-8&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;title&gt;3D </span><span
+style='font-family:"新細明體",serif'>動畫會員卡</span><span lang=EN-US>&lt;/title&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    :root {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --card-width: 400px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --card-height: 250px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --primary-color: #d1aeb7; /* </span><span
+style='font-family:"新細明體",serif'>莫蘭迪粉深色</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --secondary-color: #ebd5d9; /* </span><span
+style='font-family:"新細明體",serif'>莫蘭迪粉淺色</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --back-primary: #b38b96; /* </span><span
+style='font-family:"新細明體",serif'>背面莫蘭迪粉深色</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --back-secondary: #d1aeb7;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --gold: #cca69a; /* </span><span
+style='font-family:"新細明體",serif'>搭配的玫瑰金</span><span lang=EN-US>/</span><span
+style='font-family:"新細明體",serif'>香檳金色</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      --red-highlight: #c46271; /* </span><span
+style='font-family:"新細明體",serif'>柔和的莫蘭迪紅色框線</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    body {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      padding: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      justify-content: center;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      align-items: center;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      min-height: 100vh;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-color: #2c2527; /* </span><span
+style='font-family:"新細明體",serif'>帶有灰調的深褐色，襯托莫蘭迪色系</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-family: 'Segoe UI', Tahoma,
+Geneva, Verdana, sans-serif;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: white;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* 3D </span><span style='font-family:
+"新細明體",serif'>視角容器</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-container {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      perspective: 1200px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: var(--card-width);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: var(--card-height);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      cursor: pointer;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>卡片本體</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transition: transform 0.8s
+cubic-bezier(0.175, 0.885, 0.32, 1.275);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transform-style: preserve-3d;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border-radius: 16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      box-shadow: 0 20px 40px rgba(0, 0, 0,
+0.6);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>滑鼠懸停時翻轉卡片</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-container:hover .card {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transform: rotateY(180deg);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>卡片正反面共用設定</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-face {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      backface-visibility: hidden;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border-radius: 16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      overflow: hidden;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      flex-direction: column;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      box-sizing: border-box;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* --- </span><span style='font-family:
+"新細明體",serif'>卡片正面</span><span lang=EN-US> --- */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-front {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background: linear-gradient(135deg,
+var(--secondary-color) 0%, var(--primary-color) 100%);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      padding: 30px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border: 1px solid rgba(255, 255, 255,
+0.4);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-logo {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-size: 24px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-weight: bold;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      letter-spacing: 2px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: var(--gold);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      justify-content: space-between;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      align-items: center;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 3;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .chip-icon {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-top: 30px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 3;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-holder-info {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-top: auto;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      justify-content: space-between;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      align-items: flex-end;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 3;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .holder-name {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-size: 18px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      letter-spacing: 2px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      text-transform: uppercase;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: #ffffff;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      text-shadow: 1px 1px 2px
+rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .member-type {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-size: 12px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: var(--gold);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      letter-spacing: 1px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      text-shadow: 1px 1px 2px
+rgba(0,0,0,0.2);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* --- </span><span style='font-family:
+"新細明體",serif'>卡片背面</span><span lang=EN-US> --- */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-back {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background: linear-gradient(135deg,
+var(--back-primary) 0%, var(--back-secondary) 100%);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transform: rotateY(180deg);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border: 1px solid rgba(255, 255, 255,
+0.3);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>磁條</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .magnetic-strip {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 45px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-color: #1a0a10;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-top: 25px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 3;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .back-content {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      padding: 20px 30px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: flex;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      flex-direction: column;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      box-sizing: border-box;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 3;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>簽名區</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .signature-bar {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 70%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 35px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-color: #e0e0e0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-top: 10px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border-radius: 4px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-image:
+repeating-linear-gradient(</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        45deg,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        transparent,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        transparent 5px,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        rgba(0, 0, 0, 0.05) 5px,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        rgba(0, 0, 0, 0.05) 10px</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      );</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>會員編號區塊</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .member-number-section {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-top: auto;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      align-self: flex-end;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      text-align: right;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .number-label {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-size: 10px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: #888;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      letter-spacing: 1px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      margin-bottom: 5px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>相對定位容器，用來疊加文字和</span><span lang=EN-US> SVG </span><span
+style='font-family:"新細明體",serif'>框線</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .number-wrapper {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      display: inline-block;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      padding: 8px 16px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .member-number {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-size: 26px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-family: 'Courier New', Courier,
+monospace;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      font-weight: bold;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      letter-spacing: 4px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      color: #fff;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: relative;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 2;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* SVG </span><span style='font-family:
+"新細明體",serif'>動畫框線設定</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .highlight-svg {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      top: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      left: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 100%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 1;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      pointer-events: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .highlight-rect {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      fill: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke: var(--red-highlight);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-width: 4px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      /* </span><span style='font-family:
+"新細明體",serif'>使用</span><span lang=EN-US> pathLength=&quot;100&quot; </span><span
+style='font-family:"新細明體",serif'>後，可以固定用</span><span lang=EN-US> 100 </span><span
+style='font-family:"新細明體",serif'>來設定比例</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-dasharray: 100;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-dashoffset: 100; /* </span><span
+style='font-family:"新細明體",serif'>初始狀態隱藏線條</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-linecap: round;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-linejoin: round;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      /* </span><span style='font-family:
+"新細明體",serif'>設定過渡效果，延遲</span><span lang=EN-US> 0.4 </span><span
+style='font-family:"新細明體",serif'>秒讓卡片先翻轉一小段時間再開始畫</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transition: stroke-dashoffset 0.6s
+ease-in-out;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>當卡片容器被</span><span lang=EN-US> hover </span><span
+style='font-family:"新細明體",serif'>時，觸發背面紅色框線的繪製動畫</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-container:hover .highlight-rect {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      stroke-dashoffset: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      transition-delay: 0.5s; /* </span><span
+style='font-family:"新細明體",serif'>延遲時間，配合卡片翻轉</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>亮晶晶材質紋理</span><span lang=EN-US> (Glitter Noise) */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .glitter-texture {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      inset: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-image:
+url(&quot;data:image/svg+xml,%3Csvg viewBox='0 0 200 200'
+xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter
+id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8'
+numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25'
+height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E&quot;);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      opacity: 0.25;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      mix-blend-mode: overlay;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      pointer-events: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 1;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>閃光點點動畫</span><span lang=EN-US> (Sparkles) */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .sparkles {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      inset: 0;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-image:</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 10% 20%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 30% 60%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 60% 30%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 80% 80%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(3px 3px at 40% 10%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 90% 40%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(3px 3px at 20% 80%,
+#fff, rgba(0,0,0,0)),</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        radial-gradient(2px 2px at 70% 90%,
+#fff, rgba(0,0,0,0));</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background-size: 150px 150px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      animation: twinkle 3s infinite
+alternate;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      opacity: 0.6;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      pointer-events: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 2;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    @keyframes twinkle {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      0% { opacity: 0.2; transform:
+scale(1); }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      100% { opacity: 0.9; transform:
+scale(1.05); }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>動態反光掃過的效果</span><span lang=EN-US> (Shine) */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .card-face::after {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      content: '';</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      top: -150%; left: -150%; right:
+-150%; bottom: -150%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background: linear-gradient(</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        45deg,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        rgba(255,255,255,0) 40%,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        rgba(255,255,255,0.4) 50%,</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        rgba(255,255,255,0) 60%</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      );</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      animation: shine 5s infinite;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      pointer-events: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 2;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    @keyframes shine {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      0% { transform: translateX(-20%)
+translateY(-20%); }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      100% { transform: translateX(20%)
+translateY(20%); }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    /* </span><span style='font-family:
+"新細明體",serif'>背景裝飾光暈</span><span lang=EN-US> */</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    .glow {</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      position: absolute;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      width: 150px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      height: 150px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      background: rgba(255, 255, 255, 0.4);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      filter: blur(50px);</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      border-radius: 50%;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      top: -30px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      right: -30px;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      pointer-events: none;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      z-index: 2;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    }</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;/style&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/head&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;body&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;div
+class=&quot;card-container&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;div class=&quot;card&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      </span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;!-- </span><span
+style='font-family:"新細明體",serif'>卡片正面</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;div class=&quot;card-face
+card-front&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;glitter-texture&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;sparkles&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;glow&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;card-logo&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;span&gt;PREMIUM&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;!-- </span><span
+style='font-family:"新細明體",serif'>無線感應圖示</span><span lang=EN-US> (SVG) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;svg width=&quot;24&quot;
+height=&quot;24&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot;
+stroke=&quot;var(--gold)&quot; stroke-width=&quot;2&quot;
+stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;path d=&quot;M12 2v20M17
+5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6&quot;/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;/svg&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;!-- </span><span
+style='font-family:"新細明體",serif'>晶片圖示</span><span lang=EN-US> (SVG) --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;chip-icon&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;svg width=&quot;46&quot;
+height=&quot;34&quot; viewBox=&quot;0 0 46 34&quot;
+xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;rect width=&quot;46&quot;
+height=&quot;34&quot; rx=&quot;6&quot; fill=&quot;var(--gold)&quot;/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;path d=&quot;M 0 12 L 18 12
+M 0 22 L 18 22 M 46 12 L 28 12 M 46 22 L 28 22 M 18 0 L 18 34 M 28 0 L 28
+34&quot; stroke=&quot;#b5952f&quot; stroke-width=&quot;1.5&quot;
+fill=&quot;none&quot;/&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;/svg&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;card-holder-info&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;div
+class=&quot;holder-name&quot;&gt;KALLISTA LEE&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;div
+class=&quot;member-type&quot;&gt;</span><span style='font-family:"新細明體",serif'>尊榮會員</span><span
+lang=EN-US>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;!-- </span><span
+style='font-family:"新細明體",serif'>卡片背面</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;div class=&quot;card-face
+card-back&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;glitter-texture&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;sparkles&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;magnetic-strip&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;div
+class=&quot;back-content&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;div
+class=&quot;signature-bar&quot;&gt;&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          </span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;div
+class=&quot;member-number-section&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div
+class=&quot;number-label&quot;&gt;MEMBERSHIP NO. / </span><span
+style='font-family:"新細明體",serif'>會員編號</span><span lang=EN-US>&lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;!-- </span><span
+style='font-family:"新細明體",serif'>包含數字與動畫外框的容器</span><span lang=EN-US> --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;div
+class=&quot;number-wrapper&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>              &lt;span
+class=&quot;member-number&quot;&gt;826493&lt;/span&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>              </span></p>
+
+<p class=MsoNormal><span lang=EN-US>              &lt;!-- </span><span
+style='font-family:"新細明體",serif'>動畫畫框的</span><span lang=EN-US> SVG --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>              &lt;svg
+class=&quot;highlight-svg&quot; viewBox=&quot;0 0 100 100&quot;
+preserveAspectRatio=&quot;none&quot;&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;!-- </span></p>
+
+<p class=MsoNormal><span lang=EN-US>                  </span><span
+style='font-family:"新細明體",serif'>使用</span><span lang=EN-US>
+pathLength=&quot;100&quot; </span><span style='font-family:"新細明體",serif'>讓我們可以使用百分比般的數值控制</span><span
+lang=EN-US> dasharray</span><span style='font-family:"新細明體",serif'>。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                  rx </span><span
+style='font-family:"新細明體",serif'>和</span><span lang=EN-US> ry </span><span
+style='font-family:"新細明體",serif'>控制圓角。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                  x=&quot;2&quot;
+y=&quot;2&quot; width=&quot;96&quot; height=&quot;96&quot; </span><span
+style='font-family:"新細明體",serif'>確保線條不會被</span><span lang=EN-US> SVG </span><span
+style='font-family:"新細明體",serif'>邊界裁切。</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                --&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>                &lt;rect
+class=&quot;highlight-rect&quot; x=&quot;2&quot; y=&quot;2&quot;
+width=&quot;96&quot; height=&quot;96&quot; rx=&quot;8&quot; ry=&quot;8&quot;
+pathLength=&quot;100&quot; /&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>              &lt;/svg&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>            &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>          &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>        &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>      &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>    &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>  &lt;/div&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/body&gt;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&lt;/html&gt;</span></p>
+
+</div>
+
+</body>
+
+</html>
